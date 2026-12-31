@@ -36,10 +36,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/DeyvidLucas-DEV/framebudget"
-Repository = "https://github.com/DeyvidLucas-DEV/framebudget"
-Issues = "https://github.com/DeyvidLucas-DEV/framebudget/issues"
-Changelog = "https://github.com/DeyvidLucas-DEV/framebudget/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/deyvidamorim/framebudget"
+Repository = "https://github.com/deyvidamorim/framebudget"
+Issues = "https://github.com/deyvidamorim/framebudget/issues"
+Changelog = "https://github.com/deyvidamorim/framebudget/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 audio = ["faster-whisper>=1.0"]
